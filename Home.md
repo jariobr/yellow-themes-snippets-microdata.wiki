@@ -28,7 +28,7 @@ See tree:
 
 ```
 system\themes\
-+            \assets\     // new flatsite.css
++            \assets\     // new yinyang.css, yinyang.php
 +            \snippets\   // php snippets microdata and html5
 +            \templates\  // defaults templates .html
 ```
