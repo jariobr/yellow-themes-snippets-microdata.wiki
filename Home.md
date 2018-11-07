@@ -30,7 +30,6 @@ See tree:
 system\themes\
 +            \assets\     // new flatsite.css
 +            \snippets\   // php snippets microdata and html5
-+            \js\         // javascripts modernizr and html5
 +            \templates\  // defaults templates .html
 ```
 
